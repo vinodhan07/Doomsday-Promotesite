@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <radialGradient id="capGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#1d4ed8" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#040608" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="120" r="110" fill="url(#capGlow)" />
+  <circle cx="120" cy="120" r="88" stroke="#ef4444" stroke-width="10" stroke-opacity="0.85" fill="#060a12" />
+  <circle cx="120" cy="120" r="70" stroke="#e2e8f0" stroke-width="10" stroke-opacity="0.9" fill="none" />
+  <circle cx="120" cy="120" r="52" stroke="#ef4444" stroke-width="10" stroke-opacity="0.85" fill="none" />
+  <circle cx="120" cy="120" r="36" fill="#1d4ed8" stroke="#60a5fa" stroke-width="1.5" />
+  <!-- Five-point star -->
+  <polygon points="120,88 128,110 152,110 132,124 140,148 120,133 100,148 108,124 88,110 112,110" fill="#f8fafc" />
+</svg>
