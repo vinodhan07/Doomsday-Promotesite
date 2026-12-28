@@ -81,7 +81,10 @@ export default function CharactersSection() {
         objectFit: "contain",
         objectPosition: "bottom center",
         display: "block",
-        filter: `drop-shadow(-12px 0 42px ${char.color}55)`,
+        transform: "translateZ(0)",
+        willChange: "transform, filter",
+        transition: "filter 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1)",
+        filter: `drop-shadow(0 0 42px ${char.color}77) drop-shadow(-14px 0 64px ${char.color}44)`,
       }}
     />
   );
@@ -379,7 +382,7 @@ export default function CharactersSection() {
           initial="enter"
           animate="center"
           exit="exit"
-          transition={{ duration: 0.26, ease: "easeOut" }}
+          transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
           className="absolute pointer-events-none"
           style={{
             top: 0,

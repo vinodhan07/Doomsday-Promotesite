@@ -176,7 +176,7 @@ export default function FrameHero() {
           trigger: container,
           start: "top top",
           end: "bottom bottom",
-          scrub: 1.2,
+          scrub: 1.8,
         },
       });
 

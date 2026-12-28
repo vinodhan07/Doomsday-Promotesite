@@ -210,9 +210,10 @@ function GalleryCell({
             objectFit: "cover",
             objectPosition,
             display: "block",
-            transition: "transform 0.7s cubic-bezier(0.25,0.46,0.45,0.94)",
+            willChange: "transform, filter",
+            transition: "transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), filter 0.65s cubic-bezier(0.22, 1, 0.36, 1)",
           }}
-          className="group-hover:scale-105"
+          className="group-hover:scale-105 group-hover:brightness-110"
         />
       ) : (
         <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center">
@@ -251,6 +252,12 @@ function GalleryCell({
         </div>
       )}
 
+      <div
+        className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500"
+        style={{
+          boxShadow: `inset 0 0 60px ${img.accent}44, 0 0 36px ${img.accent}28`,
+        }}
+      />
       <div
         className="absolute inset-0 pointer-events-none"
         style={{ border: "1px solid rgba(255,255,255,0.06)" }}

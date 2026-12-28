@@ -10,10 +10,12 @@ import CTASection from "./components/CTASection";
 import TrailersSection from "./components/TrailersSection";
 import QuoteSection from "./components/QuoteSection";
 import Footer from "./components/Footer";
+import CursorGlow from "./components/CursorGlow";
 
 export default function Home() {
   return (
     <main className="grain" style={{ background: "var(--void)" }}>
+      <CursorGlow />
       <Loader />
       <Navbar />
       <FrameHero />
